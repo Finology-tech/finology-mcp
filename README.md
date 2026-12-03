@@ -81,7 +81,7 @@ Every answer ends with the next rung, and `finology_service_info` returns it str
 
 - **Advisor:** Finology Software, US $99 per advisor per month or $89 per month billed annually, with a self-serve 7-day trial, no card required (add a card to keep the subscription after day 7). Includes client file import, saved scenarios, branded client reports, and the student loan and SAI calculators on up to 2 of the firm's own websites.
 - **Developer / operator:** an instant free sandbox key (`POST https://api.finology.tech/v1/keys/sandbox`,
-  25 calls/month), then the keyed endpoints with `X-Api-Key`. The keyed rung is the answer-of-record
+  25 calls, one free 30-day trial per email), then the keyed endpoints with `X-Api-Key`. The keyed rung is the answer-of-record
   surface: every answer is persisted with its rule version and an inputs hash before it is served.
   Production access is self-serve: Developer, US $49 a month for 2,000 calls, or Platform, US $499 a month
   for 100,000 calls. Docs: https://finology.tech/developers/
