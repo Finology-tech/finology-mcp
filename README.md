@@ -86,7 +86,7 @@ Every answer ends with the next rung, and `finology_service_info` returns it str
   Production access is self-serve: Developer, US $49 a month for 2,000 calls, or Platform, US $499 a month
   for 100,000 calls. Docs: https://finology.tech/developers/
 - **Keyed remote MCP:** `https://mcp.finology.tech/mcp`. Sign in with a Finology Software login (OAuth),
-  which is how Claude, ChatGPT and Microsoft Copilot connect, or send the `X-Api-Key` header. Every answer is logged and carries a
+  which is how Claude, ChatGPT, Microsoft Copilot and Grok connect, or send the `X-Api-Key` header. Every answer is logged and carries a
   verify link.
 
 ## Install
@@ -108,6 +108,12 @@ Finology Software login the first time it calls a tool; GitHub Copilot in Visual
 same address and sign-in. In Copilot Studio, add a Model Context Protocol tool with that URL and
 OAuth 2.0 Dynamic discovery; running the agent uses your firm's Copilot credits. Setup:
 https://finology.tech/finology-software-in-microsoft-copilot/
+
+**Grok.** In Grok, open Connect apps, choose Add a custom connector, and use
+`https://mcp.finology.tech/free`; Grok registers itself and you sign in with a free Finology Software
+login (5 questions in total, 15 for a borrower who uploads a federal loan file). Subscribers use
+`https://mcp.finology.tech/mcp` for their own clients. Setup:
+https://finology.tech/finology-software-in-grok/
 
 Everything below is the manual route, for other MCP clients or for a local install.
 
